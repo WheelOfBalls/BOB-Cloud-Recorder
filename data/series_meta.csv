@@ -189,3 +189,5 @@ utc,series,frequency,fee_type,fee_multiplier
 2026-12-11T15:01:22+00:00,KXETHD,hourly,quadratic,1
 2026-12-11T20:41:24+00:00,KXBTCD,hourly,quadratic,1
 2026-12-11T20:41:24+00:00,KXETHD,hourly,quadratic,1
+2026-12-12T02:21:22+00:00,KXBTCD,hourly,quadratic,1
+2026-12-12T02:21:22+00:00,KXETHD,hourly,quadratic,1
