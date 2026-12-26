@@ -264,9 +264,10 @@ class TestDriverAndGuards(unittest.TestCase):
     def test_guards_on_real_data(self):
         st, tr = os.path.join(self.out, "settlements.json"), os.path.join(self.out, "trades")
         live = self.real_copy("live")
-        with self.assertRaises(SystemExit) as e:
-            self.run_main("run", "--data", live, "--settlements", st, "--trades", tr, "--out", os.path.join(self.out, "x"))
-        self.assertIn("recording ends", str(e.exception))
+        if dt.datetime.now(UTC).timestamp() < a3.iso_ts(a3.END_UTC):    # after the end this run is allowed
+            with self.assertRaises(SystemExit) as e:
+                self.run_main("run", "--data", live, "--settlements", st, "--trades", tr, "--out", os.path.join(self.out, "x"))
+            self.assertIn("recording ends", str(e.exception))
         with self.assertRaises(SystemExit) as e:
             self.run_main("coverage", "--data", live, "--now", "2027-01-01T00:00:00+00:00")
         self.assertIn("only allowed on synthetic", str(e.exception))

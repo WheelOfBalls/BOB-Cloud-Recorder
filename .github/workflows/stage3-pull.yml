@@ -1,0 +1,23 @@
+# One-off: pulls stage 3 settlements and trade tapes after the recording ended (public, unauthenticated GETs).
+# Prints counts only. Removed again before merge.
+name: stage3-pull
+on:
+  push:
+    branches: [claude/project-thread-gfxoqa]
+    paths: [.github/workflows/stage3-pull.yml]
+permissions:
+  contents: read
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {ref: stage3-data, path: s3data}
+      - run: python3 -u results/stage3/pull_stage3_run.py analysis s3data/data out
+      - if: always()
+        run: tar czf pull.tgz out && sha256sum pull.tgz && ls out/trades | wc -l
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: stage3-pull, path: pull.tgz, retention-days: 90}
