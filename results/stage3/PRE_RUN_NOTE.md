@@ -19,3 +19,9 @@ With the frozen `pull_after_stage3.py`, called through `results/stage3/pull_stag
 
 - This run is the stage 3 result. It is not repeated with other settings.
 - The verdict is read exactly as the pre-registration's "How outcomes will be read" says. T1 decides; a T2 PASS alone justifies nothing. Deviation 2's tie-break applies.
+
+## Added after the pull, still before the run (counts only)
+
+- Pulled on a GitHub runner (Actions run 51938524544), 2026-12-26 11:07 to 13:14 UTC, because the address Claude's container uses had little of its Kalshi quota left.
+- Settlements: 307,244 markets of 1,256 hourly events, 0 without a yes/no result, 0 historical-endpoint errors. `settlements.json` sha256 `cb5b3ecec33313b498088ee1d53c6902b7ef84113f3832c8bc904fa93c699f1b`.
+- Trade tapes: 14,241 files (every market with a candidate row), 17,267,333 trades, 9 empty tapes, 0 truncated, 0 trades lacking a price, size or time. Archive `pull.tgz` sha256 `f9a7a5a8d8c8c7c57bbe1f881674457771f5e4ee04562396974479757efb4b29`.
