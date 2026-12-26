@@ -1,0 +1,13 @@
+# Console output captured 2026-11-05T14:49:57Z in the original November session (call toolu_01BFJhhZcu5KMJuGCyT5CJfg). Description: Reconcile L's negative crypto rule with the full tape
+
+L sample, 70-94c rule, closes Jul-Oct 2026
+all (as in L): -2.89% [-6.97, +1.19] prints 11,533 events 1051
+KXBTCD all: -2.12% [-6.44, +1.93] prints 10,924 events 832
+KXBTCD 5pm events: +3.70% [-8.75, +12.07] prints 994 events 107
+KXBTCD other hours: -2.70% [-7.14, +1.68] prints 9,930 events 725
+KXETHD all: -28.50% [-53.44, +2.15] prints 609 events 219
+KXETHD 5pm events: -81.54% [-94.63, -23.32] prints 58 events 28
+KXETHD other hours: +4.42% [-6.25, +12.32] prints 551 events 191
+
+Full 5pm KXBTCD tape, same rule, all 124 events
+full tape 5pm: +4.10% [+1.76, +6.33] events 123

@@ -1,0 +1,40 @@
+== FRESH events: the kill test
+events 104
+markets 3926
+truncated_markets 0
+prints 3418468
+contracts 368566643.8
+maker_all +1.75% [+0.92, +2.56] contracts 368,566,644 events 104
+maker_last_hour +1.69% [+0.68, +2.70] contracts 129,254,579 events 103
+maker_excl_1c_99c +1.82% [+0.93, +2.68] contracts 348,502,373 events 104
+maker_buy_ge_50c +3.59% [+1.71, +5.45] contracts 224,803,355 events 104
+maker_last_hour_excl_1c_99c +1.88% [+0.74, +3.01] contracts 113,661,944 events 103
+maker_1_6h +2.12% [+0.95, +3.24] contracts 84,004,379 events 103
+maker_gt_6h +1.61% [+0.01, +3.04] contracts 155,307,686 events 104
+taker_net -4.73% [-5.83, -3.59] contracts 368,566,644 events 104
+maker_month_07 +2.08% [+0.71, +3.43] contracts 118,331,533 events 31
+maker_month_08 +1.17% [-0.79, +3.00] contracts 110,227,917 events 31
+maker_month_09 +2.50% [+1.28, +3.61] contracts 73,896,994 events 21
+maker_month_10 +1.33% [-0.38, +2.90] contracts 66,110,199 events 21
+pnl {'total': 3714920.9855999732, 'top3': 597906.1223999913, 'top5': 960240.9502999906, 'events_positive': 77, 'total_excl_top3': 3117014.863199982}
+C1 kill: False | C2 kill: False
+== All events (secondary)
+events 124
+markets 4665
+truncated_markets 0
+prints 4163995
+contracts 436818222.57
+maker_all +1.72% [+0.93, +2.47] contracts 436,818,223 events 124
+maker_last_hour +1.68% [+0.74, +2.52] contracts 151,891,638 events 123
+maker_excl_1c_99c +1.78% [+0.94, +2.58] contracts 412,635,733 events 124
+maker_buy_ge_50c +3.45% [+1.76, +5.07] contracts 265,665,672 events 124
+maker_last_hour_excl_1c_99c +1.86% [+0.82, +2.80] contracts 133,135,402 events 123
+maker_1_6h +1.77% [+0.76, +2.77] contracts 100,187,150 events 123
+maker_gt_6h +1.72% [+0.19, +3.10] contracts 184,739,435 events 124
+taker_net -4.65% [-5.67, -3.59] contracts 436,818,223 events 124
+maker_month_07 +2.08% [+0.70, +3.41] contracts 118,331,533 events 31
+maker_month_08 +1.17% [-0.87, +3.11] contracts 110,227,917 events 31
+maker_month_09 +1.75% [+0.33, +3.07] contracts 105,465,739 events 30
+maker_month_10 +1.81% [+0.46, +2.99] contracts 100,274,778 events 31
+maker_month_11 +4.05% [+0.00, +4.05] contracts 2,518,255 events 1
+pnl {'total': 4317186.602699991, 'top3': 633557.9219000175, 'top5': 1013086.3133000158, 'events_positive': 94, 'total_excl_top3': 3683628.6807999737}

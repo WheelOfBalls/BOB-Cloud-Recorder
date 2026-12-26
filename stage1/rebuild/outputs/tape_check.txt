@@ -1,0 +1,2 @@
+trades_J markets 739 prints 745527 volume mismatches 0 [] worst event ratio (0.9999999999999999, 'KXBTCD-26OCT3017')
+tape markets 3926 prints 3418468 volume mismatches 0 [] worst event ratio (1.0, 'KXBTCD-26AUG0117')
