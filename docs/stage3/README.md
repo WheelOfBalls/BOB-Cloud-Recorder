@@ -1,5 +1,6 @@
 # Stage 3 (pre-registered; counts-only pilot recording, live recording from 2026-11-20)
 
+- **Result (2026-12-26): INCONCLUSIVE**, see [`../RESULTS_stage3.md`](../RESULTS_stage3.md).
 - [`DESIGN.md`](DESIGN.md): why stage 2 can't decide, what stage 3 changes, the power results, costs and recorder changes. Read this first.
 - [`PREREGISTRATION_stage3.md`](PREREGISTRATION_stage3.md): **Approved 2026-11-06 and frozen** (sha256 in `DESIGN.md`). Changes only through its deviations log.
 - [`REVIEW.md`](REVIEW.md): red-team review of the design, corrected power estimate, and the edits it made to the draft.
