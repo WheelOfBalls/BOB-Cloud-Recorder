@@ -1,0 +1,18 @@
+== J's 20 events (code check)
+events 20
+markets 739
+truncated_markets 0
+prints 745527
+contracts 68251578.77000001
+maker_all +1.56% [-0.50, +3.41] contracts 68,251,579 events 20
+maker_last_hour +1.66% [+0.39, +2.80] contracts 22,637,058 events 20
+maker_excl_1c_99c +1.59% [-0.58, +3.57] contracts 64,133,360 events 20
+maker_buy_ge_50c +2.72% [-0.78, +6.67] contracts 40,862,316 events 20
+maker_last_hour_excl_1c_99c +1.72% [+0.16, +3.07] contracts 19,473,458 events 20
+maker_1_6h -0.05% [-1.94, +2.04] contracts 16,182,771 events 20
+maker_gt_6h +2.34% [-2.18, +6.34] contracts 29,431,749 events 20
+taker_net -4.28% [-6.80, -1.57] contracts 68,251,579 events 20
+maker_month_09 +0.04% [-2.84, +3.43] contracts 31,568,745 events 9
+maker_month_10 +2.73% [+1.02, +4.48] contracts 34,164,579 events 10
+maker_month_11 +4.05% [+0.00, +4.05] contracts 2,518,255 events 1
+pnl {'total': 602265.617100019, 'top3': 524791.6996000276, 'top5': 639691.1734000258, 'events_positive': 17, 'total_excl_top3': 77473.91749999137}

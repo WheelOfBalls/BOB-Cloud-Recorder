@@ -6,6 +6,7 @@ sys.path.insert(0, os.path.dirname(HERE)); sys.path.insert(0, HERE)
 import analyze_stage3 as a3  # noqa: E402
 import analyze_stage2 as a2  # noqa: E402
 import make_fixture_stage3 as mf  # noqa: E402
+from unittest import mock  # noqa: E402
 
 UTC = dt.timezone.utc
 START = dt.datetime(2026, 11, 20, tzinfo=UTC).timestamp()
@@ -264,10 +265,14 @@ class TestDriverAndGuards(unittest.TestCase):
     def test_guards_on_real_data(self):
         st, tr = os.path.join(self.out, "settlements.json"), os.path.join(self.out, "trades")
         live = self.real_copy("live")
-        if dt.datetime.now(UTC).timestamp() < a3.iso_ts(a3.END_UTC):    # after the end this run is allowed
-            with self.assertRaises(SystemExit) as e:
-                self.run_main("run", "--data", live, "--settlements", st, "--trades", tr, "--out", os.path.join(self.out, "x"))
-            self.assertIn("recording ends", str(e.exception))
+        # the clock is pinned to before the recording end, so this guard is still tested after that date
+        class Before(dt.datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return cls(2026, 12, 1, tzinfo=tz)
+        with mock.patch.object(a3.dt, "datetime", Before), self.assertRaises(SystemExit) as e:
+            self.run_main("run", "--data", live, "--settlements", st, "--trades", tr, "--out", os.path.join(self.out, "x"))
+        self.assertIn("recording ends", str(e.exception))
         with self.assertRaises(SystemExit) as e:
             self.run_main("coverage", "--data", live, "--now", "2027-01-01T00:00:00+00:00")
         self.assertIn("only allowed on synthetic", str(e.exception))

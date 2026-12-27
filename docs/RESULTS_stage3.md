@@ -36,3 +36,8 @@ Several of these splits have intervals above zero. There are many splits, none i
 - **Data:** 307,244 markets settled, 0 without a result. 17,267,333 trades, all parsed, no tape truncated. No trade lacked a hedge path and no maker order lacked a tape.
 - **Limits:** one four-week market regime, and BTC and ETH move together.
 - **Raw pull:** settlements and trade tapes (455 MB) are not in the repository. Their sha256 values are in the pre-run note. Copies: the `stage3-pull` artifact of Actions run 51938524544 (kept 90 days) and `stage3_final/pull.tgz` in the project files.
+
+## After the result
+
+- **2026-12-27: idea stopped.** Mattias agreed to stop the options-anchor idea after this result and stage 2's KILL. The `stage2-recorder` and `stage3-recorder` workflows were disabled; the recorded data and its branches are kept.
+- The test guard described in the pre-run note was replaced on merge by the version from PR #23, which pins the clock and so still tests the refusal. No analysis code changed.
