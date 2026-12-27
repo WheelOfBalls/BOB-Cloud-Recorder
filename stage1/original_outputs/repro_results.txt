@@ -1,0 +1,34 @@
+# Console output captured 2026-11-05T14:00:20Z in the original November session (call toolu_01AEHpVnwU2UGxQcwRGDfetc). Description: Reproduce J's published numbers with the new analysis
+
+== J's 20 events (code check)
+events 20
+markets 739
+truncated_markets 0
+prints 745112
+contracts 68191878.55000001
+maker_all +1.55% [-0.50, +3.41] contracts 68,191,879 events 20
+maker_last_hour +1.66% [+0.39, +2.80] contracts 22,636,934 events 20
+maker_excl_1c_99c +1.59% [-0.58, +3.57] contracts 64,075,556 events 20
+maker_buy_ge_50c +2.72% [-0.78, +6.67] contracts 40,829,090 events 20
+maker_last_hour_excl_1c_99c +1.72% [+0.16, +3.07] contracts 19,473,458 events 20
+maker_1_6h -0.05% [-1.94, +2.04] contracts 16,172,214 events 20
+maker_gt_6h +2.34% [-2.18, +6.34] contracts 29,382,731 events 20
+taker_net -4.28% [-6.80, -1.57] contracts 68,191,879 events 20
+maker_month_09 +0.03% [-2.84, +3.43] contracts 31,509,045 events 9
+maker_month_10 +2.73% [+1.02, +4.48] contracts 34,164,579 events 10
+maker_month_11 +4.05% [+0.00, +4.05] contracts 2,518,255 events 1
+pnl {'total': 601299.0604000059, 'top3': 523825.1429000033, 'top5': 638724.616700002, 'events_positive': 17, 'total_excl_top3': 77473.9175000026}
+---
+1:markets 739 truncated 0 trades 745112 events 20 load s 13
+4:| price paid | taker contracts | taker net ret (dollar-wtd) [95% CI] | maker contracts | maker ret [95% CI] |
+18:all: contracts 68,191,879; taker net -4.3% [-6.8,-1.8]; maker +1.6% [-0.4,+3.4]; taker gross cents/contract -0.882 [-1.920,+0.210]
+19:excl 1c/99c prints: contracts 64,075,556; taker net -4.5% [-7.2,-1.8]; maker +1.6% [-0.4,+3.5]; taker gross cents/contract -0.909 [-2.020,+0.250]
+20:>6h before close: contracts 29,382,731; taker net -5.8% [-11.7,+0.0]; maker +2.3% [-1.8,+6.4]; taker gross cents/contract -1.355 [-3.722,+1.071]
+21:1-6h: contracts 16,172,214; taker net -2.3% [-5.0,+0.1]; maker -0.1% [-1.9,+2.0]; taker gross cents/contract +0.029 [-1.122,+1.063]
+22:<=1h: contracts 22,636,934; taker net -3.8% [-5.2,-2.3]; maker +1.7% [+0.5,+2.8]; taker gross cents/contract -0.918 [-1.582,-0.255]
+23:maker buying >=50c: +2.7% [-0.8,+6.6] | maker buying 50-98c excl 99c: +2.9% [-0.9,+7.1]
+24:maker buying <=10c: -6.4% [-62.5,+55.9]
+28:maker $ P&L total 601299 ; by event (largest |.|): [('KXBTCD-26OCT0917', 225577), ('KXBTCD-26SEP1817', -188951), ('KXBTCD-26SEP1517', 157978), ('KXBTCD-26OCT3017', 140
+29:events with maker P&L>0: 17 of 20 ; total excluding top-3 positive events: 77474
+104 events 3926 markets
+0 KXBTCD-26JUL0117-T68749.99 61 61 0

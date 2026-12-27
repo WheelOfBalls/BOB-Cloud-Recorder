@@ -1,0 +1,29 @@
+# Console output captured 2026-11-05T14:48:30Z in the original November session (call toolu_01EEJ5Gut2gtYERswb3AjPf9). Description: Decompose maker returns into spread, drift and direction
+
+D:\Coding\Projects\BOB\research_notes\Prediction market edge research\N_crypto_kill_test\scripts\explore_after_pass.py:13: UserWarning: no explicit representation of timezones available for np.datetime64
+  t = np.array([x["created_time"][:23] for x in tr], dtype="datetime64[ms]").astype("int64") / 1000.0
+All makers, cents per contract, contract-weighted, 104 fresh events
+all prints
+  held to settlement +1.008c [+0.521, +1.463] (coverage 100%)
+  markout 1 min +0.189c [+0.156, +0.220] (coverage 85%)
+  markout 5 min +0.306c [+0.242, +0.369] (coverage 94%)
+  markout 30 min +0.531c [+0.380, +0.681] (coverage 98%)
+  on 5-min sample: settlement +0.998c [+0.533, +1.439] (coverage 100%) | after 5 min to settlement +0.692c [+0.234, +1.124] (coverage 100%)
+last hour
+  held to settlement +0.985c [+0.395, +1.541] (coverage 100%)
+  markout 1 min +0.354c [+0.294, +0.414] (coverage 99%)
+  markout 5 min +0.498c [+0.362, +0.631] (coverage 100%)
+  markout 30 min +0.807c [+0.417, +1.178] (coverage 100%)
+  on 5-min sample: settlement +0.985c [+0.392, +1.543] (coverage 100%) | after 5 min to settlement +0.486c [-0.115, +1.035] (coverage 100%)
+over 1h
+  held to settlement +1.021c [+0.434, +1.556] (coverage 100%)
+  markout 1 min +0.076c [+0.048, +0.103] (coverage 78%)
+  markout 5 min +0.192c [+0.142, +0.240] (coverage 91%)
+  markout 30 min +0.378c [+0.272, +0.482] (coverage 97%)
+  on 5-min sample: settlement +1.006c [+0.466, +1.523] (coverage 100%) | after 5 min to settlement +0.814c [+0.272, +1.322] (coverage 100%)
+taker bought YES contract share 53.4% maker held to settlement -0.292c [-4.161, +3.543] (coverage 100%)
+taker bought NO contract share 46.6% maker held to settlement +2.496c [-1.225, +6.190] (coverage 100%)
+
+Direction, 103 events: intercept +2.10% [+1.50, +2.72]; beta to daily BTC log return -1.11 [-1.40, -0.67]
+mean daily BTC log return +0.162%, sd 1.77%, corr(r,x) -0.57; BTC start 60,073 end 77,788
+down days maker return 3.59% (n=47), up days 0.16% (n=56)

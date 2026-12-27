@@ -4,7 +4,7 @@ BOB is a staged, pre-registered test of whether Kalshi's crypto price contracts 
 
 | Stage | What | Dates (UTC) | Where |
 |---|---|---|---|
-| 1 | Historical maker tape study. Passed. Its code lives on the Windows computer, not here. | done | `docs/PREREGISTRATION_stage1.md`, `docs/RESULTS_stage1.md` |
+| 1 | Historical maker tape study. Passed. Code recovered and rerun in December 2026 after the original drive failed. | done | `stage1/`, `docs/PREREGISTRATION_stage1.md`, `docs/RESULTS_stage1.md` |
 | 2 | 5-minute snapshots of the daily 5pm Bitcoin contracts and the Deribit chain, from the Windows computer and from GitHub Actions; tests S1 to S3 | recording 2026-11-05 to 2026-11-19 15:25; one-shot run after that | `stage2/`, `analysis/`, `docs/PREREGISTRATION_stage2.md` |
 | 3 | Hourly Bitcoin and Ether contracts with a delta hedge; tests T1 and T2 | live 2026-11-20 00:00 to 2026-12-18 00:00; one-shot run after that | `stage3/`, `analysis/analyze_stage3.py`, `docs/stage3/` |
 
