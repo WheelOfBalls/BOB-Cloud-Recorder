@@ -115,4 +115,4 @@ if __name__ == "__main__":
         if os.path.exists(out):
             sys.exit("already run once; not running again")
         res = {"coverage": c, **analyse(rows, json.load(open(os.path.join(d, "outcomes.json"))))}
-        json.dump(res, open(out, "w"), indent=1); print(json.dumps(res, indent=1))
+        s = json.dumps(res, indent=1, default=float); open(out, "w").write(s); print(s)

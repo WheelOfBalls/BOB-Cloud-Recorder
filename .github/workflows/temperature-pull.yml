@@ -1,11 +1,10 @@
 # One download for temperature/PREREGISTRATION_temperature.md. Public read-only Kalshi data at about 3 requests a second;
-# no secrets, no accounts, no orders. Starts when temperature/START_PULL is pushed. Nothing is pushed back; the files are
+# no secrets, no accounts, no orders. Ran once on 2027-01-01, started by pushing temperature/START_PULL; now manual only. Nothing is pushed back; the files are
 # kept as a run artifact for 30 days. Settlements are stored but never printed.
 name: temperature-pull
 
 on:
-  push:
-    paths: ["temperature/START_PULL"]
+  workflow_dispatch:
 
 permissions:
   contents: read
