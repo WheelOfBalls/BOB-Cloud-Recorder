@@ -1,0 +1,35 @@
+# One download for temperature/PREREGISTRATION_temperature.md. Public read-only Kalshi data at about 3 requests a second;
+# no secrets, no accounts, no orders. Ran once on 2027-01-01, started by pushing temperature/START_PULL; now manual only. Nothing is pushed back; the files are
+# kept as a run artifact for 30 days. Settlements are stored but never printed.
+name: temperature-pull
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: temperature-pull
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install numpy==2.3.4
+      - run: python -m unittest discover -s temperature/tests
+      - run: timeout 340m python -u temperature/pull.py "$RUNNER_TEMP/temp"
+      - name: Coverage only
+        run: python temperature/analyze.py check "$RUNNER_TEMP/temp"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: temperature-data
+          path: ${{ runner.temp }}/temp
+          retention-days: 30
